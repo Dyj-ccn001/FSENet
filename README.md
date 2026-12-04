@@ -2,7 +2,7 @@
 
 ## Overview
 
-FSENet restores packed RAW images using a frequency-domain backbone and a lightweight spatial branch. The spatial branch recovers Bayer neighborhood information from the packed input. Bidirectional attention and bounded feature modulation connect the two branches. The paper evaluates FSENet on Deblur-RAW and SID Sony. [Final manuscript by Yujie Duan](https://www.overleaf.com/project/6a29d1c98f2070506e883b8b)
+FSENet restores packed RAW images using a frequency-domain backbone and a lightweight spatial branch. The spatial branch recovers Bayer neighborhood information from the packed input. Bidirectional attention and bounded feature modulation connect the two branches. We evaluates FSENet on Deblur-RAW and SID Sony.
 
 ## Network Architecture
 
@@ -38,7 +38,9 @@ In `options/FSENet.yml` or `options/FSENet_plus.yml`, set `training_args.train_d
 
 ### SID Sony
 
-Download the Sony subset of *Learning to See in the Dark* and refer to the original Sony split lists. [SID Sony](https://github.com/cchen156/learning-to-see-in-the-dark) · [Sony split lists](https://drive.google.com/drive/folders/1DIuBcbq0wjbzmmSp0XSp7vrnW-jiKLFD)
+Download the Sony subset of *Learning to See in the Dark* and refer to the original Sony split lists. 
+[SID Sony](https://github.com/cchen156/learning-to-see-in-the-dark) 
+[Sony split lists](https://drive.google.com/drive/folders/1DIuBcbq0wjbzmmSp0XSp7vrnW-jiKLFD)
 
 Keep the original `.ARW` filenames. The `Sony/` root directory contains `short/` for short-exposure inputs and `long/` for long-exposure references.
 
