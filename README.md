@@ -6,7 +6,23 @@ FSENet restores packed RAW images using a frequency-domain backbone and a lightw
 
 ## Network Architecture
 
-![FSENet network architecture](figs/FSENet.pdf)
+### Overall Architecture
+
+FSENet adopts an asymmetric dual-branch U-Net consisting of a frequency backbone and a lightweight spatial auxiliary branch.
+
+![Overall Architecture of FSENet](figs/FSENet.png)
+
+### Frequency and Spatial Enhancement Blocks
+
+The FrE-Block and SpE-Block perform frequency-domain and spatial-domain feature enhancement, respectively.
+
+![FrE-Block and SpE-Block](figs/FrE-SpE_Block.png)
+
+### Controlled Cross-Branch Interaction
+
+BCA enables bidirectional interaction at the input level, while BCAFiLM performs bounded feature modulation at the encoder stages.
+
+![BCA and BCAFiLM](figs/BCA_BCAFILM.png)
 
 ## 1. Environment
 
