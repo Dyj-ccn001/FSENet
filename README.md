@@ -6,7 +6,7 @@ FSENet restores packed RAW images using a frequency-domain backbone and a lightw
 
 ## Network Architecture
 
-![FSENet network architecture](figs/FSENet.jpg)
+![FSENet network architecture](figs/FSENet.pdf)
 
 ## 1. Environment
 
